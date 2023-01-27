@@ -13,4 +13,7 @@ Here is my documentation.
 
 ![This is myself singing](https://github.com/tgillyforrer/sample-portfolio-tgf/blob/main/-3770.JPG)
 
+<div align="left"><a href="https://www.youtube.com/watch?v=ySrochYNlkk"><img src="https://img.youtube.com/vi/ySrochYNlkk/0.jpg" style="width:100%;">
+</a></div>
+
 [tgilly08@gmail.com](mailto:tgilly08@gmail.com)
