@@ -1,3 +1,5 @@
+> This is a work in progress. I am learning Tech Writing formally for the first time weekly on Fridays and will be adding to my Wiki as I go!
+
 # Overview
 Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
 
