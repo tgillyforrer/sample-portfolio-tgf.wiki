@@ -38,15 +38,16 @@ In order to create a Presentation in Canva, you will need to first create an acc
 > * Student
 > * Non-profit or charity
 4. Choose whether you would like to start a free trial of Canva Pro or click **Maybe Later**.
-5. 
+
+## Result
+After you have completed these steps, you will have successfully created your Canva account. The result should look like this:
+
+
+***
 
 # Templates
 To make your work easier, there are several templates that represent the different information types you can use to write your software documentation. When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
 
-## Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
-
-### Example
-_In this section example on performing the steps to achieve the expected result._
+## Example
 
 # Reference
